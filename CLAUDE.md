@@ -44,7 +44,7 @@ Orden de carga: `vendor/supabase.js → config → reglas → store → demo →
 
 ## Pruebas
 ```
-node --test 'tests/*.test.js'     # reglas (lotes y NC)
+node --test 'tests/*.test.js'     # reglas (lotes y NC) y formulario de piloto
 tests/sql/correr.sh               # base (necesita Postgres local; como usuario postgres)
 # Sin Postgres instalado, con Docker:
 #   docker run -d --name qos-pg -e POSTGRES_HOST_AUTH_METHOD=trust -v "$PWD":/app:ro postgres:16
@@ -58,6 +58,13 @@ node tests/e2e/productos.js       # catálogo: lote desde producto, guardar como
 node tests/e2e/horario.js         # control por horario: próximo control, atrasado, editor
 node tests/e2e/firma.js           # firma del dictamen y del cierre de NC: clave, reabrir, sin señal
 ```
+
+## Página de venta (`piloto/`)
+- `piloto/index.html` es la landing pública (https://roca-byte.github.io/qualityos/piloto/), aparte
+  de la app: no está en `ARCHIVOS` de `sw.js` ni comparte scripts con la app.
+- El formulario guarda en una planilla de Google con `piloto/apps-script.gs` (que también avisa
+  por mail). Sin `PILOTO_CONFIG.sheetUrl`, o si falla, abre un mail ya escrito. Pruebas:
+  `tests/piloto.test.js`.
 
 ## Guía y demo
 - `docs/GUIA.md` es la guía para usuarios, con capturas de `docs/img/`.

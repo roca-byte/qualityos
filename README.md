@@ -6,7 +6,7 @@
 
 **Del lote al dictamen, unidad por unidad, desde la tablet y aunque no haya señal.**
 
-[Abrir la app](https://roca-byte.github.io/qualityos/) · [Video (2:20)](docs/video/qualityos-demo.mp4) · [Guía de uso](docs/GUIA.md) · [Cómo se usa](#cómo-se-usa) · [Licencia](#licencia)
+**[Pedí tu piloto gratis](https://roca-byte.github.io/qualityos/piloto/)** · [Abrir la app](https://roca-byte.github.io/qualityos/) · [Video (2:20)](docs/video/qualityos-demo.mp4) · [Guía de uso](docs/GUIA.md) · [Cómo se usa](#cómo-se-usa) · [Licencia](#licencia)
 
 <img src="docs/img/demo.gif" alt="Recorrido: crear un lote, controlarlo y dictaminarlo" width="280">
 
@@ -111,6 +111,14 @@ empresas nuevas las da de alta el administrador de la plataforma.
   solo la pantalla: esconder un botón no alcanza para saltearlos.
 - **Todo queda registrado.** Cada versión de cada lote se guarda con quién la hizo y cuándo.
 - **Borrar no es perder.** Un lote borrado queda marcado y no vuelve a aparecer por error.
+
+## ¿La querés usar en tu planta?
+
+Ofrezco un **piloto gratis de 30 a 60 días**: la dejo armada con tus plantillas de control,
+la usan con lotes reales y al final me das tu opinión. Si les sirve, sigue con un precio fijo
+por mes por planta.
+
+<p align="center"><a href="https://roca-byte.github.io/qualityos/piloto/#piloto"><b>👉 Pedí tu piloto</b></a></p>
 
 ## Licencia
 
