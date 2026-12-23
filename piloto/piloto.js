@@ -11,7 +11,7 @@
 var PILOTO_CONFIG = {
   // URL de la app web de Apps Script ("Implementar → Nueva implementación → App web").
   // Termina en /exec. Es pública a propósito: solo sirve para agregar filas a la planilla.
-  sheetUrl: '',
+  sheetUrl: 'https://script.google.com/macros/s/AKfycbzdRQXcN-wfPiCzzgs00xRT4WuHI0mCxX8ASlmFS4g0NzUzJo4L_nBwack1K19N9FegIA/exec',
   // A dónde va el mail cuando la planilla no está conectada (o si el envío falla).
   email: 'maxyroca7@gmail.com'
 };
